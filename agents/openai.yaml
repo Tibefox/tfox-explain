@@ -1,0 +1,4 @@
+interface:
+  display_name: "讲解skill"
+  short_description: "从小例子讲到原理，分步图解，穿插练习并在订正后复测"
+  default_prompt: "用 $tfox-explain 讲一小节，先举例再讲原理。给我一道能独立完成的练习，等我回答后再讲评。"
